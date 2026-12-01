@@ -1,0 +1,25 @@
+# depslib dependency file v1.0
+1794286719 source:c:\users\user\desktop\red7\main.cpp
+	<iostream>
+	<fstream>
+	<sstream>
+	<regex>
+	<string>
+	<iomanip>
+	<windows.h>
+
+1794286971 source:c:\users\user\desktop\myproject\red7\main.cpp
+	<iostream>
+	<fstream>
+	<sstream>
+	<regex>
+	<string>
+	<iomanip>
+	<windows.h>
+
+1796099113 source:c:\users\user\desktop\red(7)9\main.cpp
+	<iostream>
+	<string>
+	<iomanip>
+	<windows.h>
+
