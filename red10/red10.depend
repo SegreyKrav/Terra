@@ -1,0 +1,7 @@
+# depslib dependency file v1.0
+1797310006 source:c:\users\user\desktop\red10\main.cpp
+	<iostream>
+	<vector>
+	<windows.h>
+	<string>
+
